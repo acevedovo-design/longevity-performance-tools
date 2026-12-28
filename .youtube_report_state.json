@@ -351,6 +351,14 @@
       "total_likes": 5590,
       "total_comments": 668,
       "subscriber_count": 2490
+    },
+    {
+      "captured_at_utc": "2026-12-28T21:58:57Z",
+      "videos_tracked": 319,
+      "total_views": 286979,
+      "total_likes": 5624,
+      "total_comments": 683,
+      "subscriber_count": 2500
     }
   ]
 }
